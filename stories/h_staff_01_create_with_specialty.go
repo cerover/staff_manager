@@ -1,5 +1,3 @@
-//go:build !wasm
-
 package stories
 
 import "webtyp.com/apptest"

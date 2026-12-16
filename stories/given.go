@@ -1,5 +1,3 @@
-//go:build !wasm
-
 // Package stories trae lo que las historias de usuario de otros dominios necesitan de staff_manager, hecho por su
 // propia pantalla, como lo haría el administrador. Corre con webtyp.com/apptest.
 package stories
