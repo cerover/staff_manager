@@ -28,7 +28,8 @@ require (
 
 require (
 	webtyp.com/await v0.1.2 // indirect
-	webtyp.com/backoff v0.2.0 // indirect
+	webtyp.com/backoff v0.2.4 // indirect
+	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
 	webtyp.com/changelog v0.2.66 // indirect
@@ -36,6 +37,7 @@ require (
 	webtyp.com/components v0.8.99 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
+	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/definitioncheck v0.0.17 // indirect
 	webtyp.com/document v0.0.5 // indirect
 	webtyp.com/erd v0.0.65 // indirect
@@ -55,7 +57,7 @@ require (
 	webtyp.com/jsvalue v0.1.6 // indirect
 	webtyp.com/media v0.0.51 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/outbox v0.1.72 // indirect
+	webtyp.com/outbox v0.1.73 // indirect
 	webtyp.com/preferences v0.0.27 // indirect
 	webtyp.com/print v0.0.4 // indirect
 	webtyp.com/rpc v0.2.60 // indirect

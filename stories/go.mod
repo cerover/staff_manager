@@ -20,7 +20,7 @@ require (
 	golang.org/x/tools v0.51.0 // indirect
 	webtyp.com/artifacts v0.1.20 // indirect
 	webtyp.com/await v0.1.2 // indirect
-	webtyp.com/backoff v0.2.0 // indirect
+	webtyp.com/backoff v0.2.4 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
@@ -29,6 +29,7 @@ require (
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
 	webtyp.com/crud v0.0.49 // indirect
+	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/css v0.4.42 // indirect
 	webtyp.com/dbsync v0.0.0-00010101000000-000000000000 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
@@ -64,7 +65,7 @@ require (
 	webtyp.com/modfind v0.0.11 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/orm v0.12.72 // indirect
-	webtyp.com/outbox v0.1.72 // indirect
+	webtyp.com/outbox v0.1.73 // indirect
 	webtyp.com/postgres v0.4.56 // indirect
 	webtyp.com/pwa v0.2.24 // indirect
 	webtyp.com/router v0.5.25 // indirect
