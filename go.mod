@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	webtyp.com/crud v0.0.50
 	webtyp.com/css v0.4.42
-	webtyp.com/dbsync v0.0.0-00010101000000-000000000000
+	webtyp.com/dbsync v0.3.118
 	webtyp.com/ddl v0.0.66
 	webtyp.com/dom v0.13.41
 	webtyp.com/events v0.1.22
@@ -75,5 +75,3 @@ replace webtyp.com/widget => ../../../webtyp/widget
 replace webtyp.com/dom => ../../../webtyp/dom
 
 replace webtyp.com/gamepad => ../../../webtyp/gamepad
-
-replace webtyp.com/dbsync => ../../../webtyp/dbsync
