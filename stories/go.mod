@@ -57,7 +57,7 @@ require (
 	webtyp.com/input v0.2.18 // indirect
 	webtyp.com/js v0.1.12 // indirect
 	webtyp.com/json v0.5.40 // indirect
-	webtyp.com/keyring v0.2.10 // indirect
+	webtyp.com/keyring v0.2.11 // indirect
 	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/mcp v0.3.54 // indirect
 	webtyp.com/minify/v2 v2.25.1 // indirect
@@ -67,12 +67,12 @@ require (
 	webtyp.com/orm v0.12.73 // indirect
 	webtyp.com/outbox v0.1.74 // indirect
 	webtyp.com/postgres v0.4.56 // indirect
-	webtyp.com/pwa v0.2.24 // indirect
+	webtyp.com/pwa v0.2.61 // indirect
 	webtyp.com/router v0.5.25 // indirect
 	webtyp.com/rpc v0.2.60 // indirect
 	webtyp.com/screenshot v0.0.2 // indirect
 	webtyp.com/securityevent v0.0.10 // indirect
-	webtyp.com/sitec v0.2.135 // indirect
+	webtyp.com/sitec v0.2.139 // indirect
 	webtyp.com/storage v0.2.14 // indirect
 	webtyp.com/svg v0.3.46 // indirect
 	webtyp.com/time v0.6.8 // indirect
