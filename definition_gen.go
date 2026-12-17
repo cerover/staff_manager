@@ -4,7 +4,6 @@ package staffmanager
 
 import (
 	"webtyp.com/model"
-	"webtyp.com/orm"
 	"webtyp.com/crud"
 	"webtyp.com/time"
 )
@@ -95,23 +94,6 @@ var StaffMember_ = struct {
 	UpdatedAt: "updated_at",
 }
 
-func ReadOneStaffMember(qb *orm.QB, model *StaffMember) (*StaffMember, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllStaffMember(qb *orm.QB) (StaffMemberList, error) {
-	var results StaffMemberList
-	err := qb.ReadAll(
-		func() model.Model { return &StaffMember{} },
-		func(m model.Model) { results = append(results, m.(*StaffMember)) },
-	)
-	return results, err
-}
-
 type StaffDevice struct {
 	StaffId string
 	DeviceId string
@@ -157,23 +139,6 @@ var StaffDevice_ = struct {
 }{
 	StaffId: "staff_id",
 	DeviceId: "device_id",
-}
-
-func ReadOneStaffDevice(qb *orm.QB, model *StaffDevice) (*StaffDevice, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllStaffDevice(qb *orm.QB) (StaffDeviceList, error) {
-	var results StaffDeviceList
-	err := qb.ReadAll(
-		func() model.Model { return &StaffDevice{} },
-		func(m model.Model) { results = append(results, m.(*StaffDevice)) },
-	)
-	return results, err
 }
 
 func (m *StaffDevice) SchemaExt() []model.FieldExt {

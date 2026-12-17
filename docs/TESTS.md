@@ -21,6 +21,7 @@
 | [TestSeed_Load](../tests/seed_test.go) | `seed.Load` carga las personas de la demo |
 | [TestUI_Screens](../tests/ui_view_test.go) | la pantalla del personal se construye |
 | [TestUI_ViewReloadReadsStaff](../tests/ui_view_test.go) | recargar la vista pide `staff_member.read` |
-| [TestDemo_Valid](../tests/demo_test.go) | `seed.Demo()` (wasm) es válida y entrega al menos una pantalla |
+| [TestDemo_EveryCaseOpens](../tests/demo_test.go) | Cada caso de la demo (`seed.Demo`) abre en el navegador y muestra sus pantallas |
 | [TestStaff_DeleteRemovesMemberAndDevices](../tests/test_staff_delete_test.go) | Eliminar un miembro del personal borra sus dispositivos asociados sin abortar la transacción |
 | [TestProfessionalForm_HasItsStylesheet](../tests/ui_css_test.go) | El alta rápida de profesionales trae su hoja de estilos |
+| [TestSync_StaffSendsOnlyTheSignedInProfessional](../tests/sync_test.go) | el equipo de un profesional recibe solo su propia ficha del personal, sin el RUT |

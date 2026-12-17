@@ -99,3 +99,5 @@ Las operaciones son las de [`crud`](https://github.com/webtyp/crud), pedidas con
 |---|---|---|
 | 1 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | ¿Qué entidades hay y quién decide qué? Léelo antes de tocar una regla. |
 | 2 | [docs/TESTS.md](docs/TESTS.md) | ¿Qué comportamiento está probado? Léelo antes de cambiar una regla. |
+
+Sin conexión: `SyncRules`/`SyncTables` (D22).
