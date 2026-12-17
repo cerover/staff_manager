@@ -84,5 +84,3 @@ require (
 )
 
 replace github.com/veltylabs/staff_manager => ..
-
-replace webtyp.com/layout => ../../../../webtyp/layout

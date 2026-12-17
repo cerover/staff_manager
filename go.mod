@@ -13,7 +13,7 @@ require (
 	webtyp.com/html v0.0.36
 	webtyp.com/input v0.2.18
 	webtyp.com/lang v0.1.25
-	webtyp.com/layout v0.0.0-00010101000000-000000000000
+	webtyp.com/layout v0.3.185
 	webtyp.com/model v0.2.35
 	webtyp.com/orm v0.12.73
 	webtyp.com/router v0.5.25
@@ -63,8 +63,6 @@ require (
 	webtyp.com/rpc v0.2.60 // indirect
 	webtyp.com/securityevent v0.0.10 // indirect
 )
-
-replace webtyp.com/layout => ../../../webtyp/layout
 
 replace webtyp.com/components => ../../../webtyp/components
 
