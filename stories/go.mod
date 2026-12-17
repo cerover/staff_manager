@@ -24,7 +24,7 @@ require (
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
-	webtyp.com/changelog v0.2.66 // indirect
+	webtyp.com/changelog v0.2.70 // indirect
 	webtyp.com/color v0.1.18 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
@@ -88,7 +88,5 @@ replace github.com/veltylabs/staff_manager => ..
 replace webtyp.com/dbsync => ../../../../webtyp/dbsync
 
 replace webtyp.com/view => ../../../../webtyp/view
-
-replace webtyp.com/changelog => ../../../../webtyp/changelog
 
 replace webtyp.com/layout => ../../../../webtyp/layout
