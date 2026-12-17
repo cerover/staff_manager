@@ -3,7 +3,7 @@ module github.com/veltylabs/staff_manager/stories
 go 1.27.4
 
 require (
-	github.com/veltylabs/staff_manager v0.1.261
+	github.com/veltylabs/staff_manager v0.1.262
 	webtyp.com/apptest v0.0.16
 	webtyp.com/components v0.8.99
 	webtyp.com/widget v0.6.61
