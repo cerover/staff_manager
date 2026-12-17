@@ -13,7 +13,7 @@ var CreateProfessionalAppearsInBooking = apptest.Story[Given]{
 		g.AddSpecialty(admin, "md", "Medicina general")
 		g.AddService(admin, "MD001", "Consulta médica", "25000")
 		AddProfessionalWithSpecialty(admin, "12345678-5", "Dra. Ana Rojas", "Medicina general")
-		g.EnableForStaff(admin, "30")
+		g.EnableForStaff(admin, "Consulta médica", "30")
 
 		g.OpenBooking(admin)
 		g.PickSpecialty(admin, "Medicina general")

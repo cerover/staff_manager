@@ -21,7 +21,7 @@ type Given struct {
 	SetUpAdmin      func(ses *apptest.Session)
 	AddSpecialty    func(admin *apptest.Session, prefix, name string)
 	AddService      func(admin *apptest.Session, sku, name, price string)
-	EnableForStaff  func(admin *apptest.Session, durationMin string)
+	EnableForStaff  func(admin *apptest.Session, service, durationMin string)
 	OpenBooking     func(admin *apptest.Session)
 	PickSpecialty   func(admin *apptest.Session, specialty string)
 	PickServiceChip func(admin *apptest.Session, service string)
