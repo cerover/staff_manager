@@ -3,10 +3,10 @@ module github.com/veltylabs/staff_manager
 go 1.27.4
 
 require (
-	webtyp.com/crud v0.0.49
+	webtyp.com/crud v0.0.50
 	webtyp.com/css v0.4.42
 	webtyp.com/dbsync v0.0.0-00010101000000-000000000000
-	webtyp.com/ddl v0.0.65
+	webtyp.com/ddl v0.0.66
 	webtyp.com/dom v0.13.41
 	webtyp.com/events v0.1.22
 	webtyp.com/fmt v1.0.5
@@ -15,9 +15,9 @@ require (
 	webtyp.com/lang v0.1.25
 	webtyp.com/layout v0.0.0-00010101000000-000000000000
 	webtyp.com/model v0.2.35
-	webtyp.com/orm v0.12.72
+	webtyp.com/orm v0.12.73
 	webtyp.com/router v0.5.25
-	webtyp.com/storage v0.2.9
+	webtyp.com/storage v0.2.14
 	webtyp.com/svg v0.3.46
 	webtyp.com/time v0.6.8
 	webtyp.com/unixid v0.3.6
@@ -57,7 +57,7 @@ require (
 	webtyp.com/jsvalue v0.1.6 // indirect
 	webtyp.com/media v0.0.51 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/outbox v0.1.73 // indirect
+	webtyp.com/outbox v0.1.74 // indirect
 	webtyp.com/preferences v0.0.27 // indirect
 	webtyp.com/print v0.0.4 // indirect
 	webtyp.com/rpc v0.2.60 // indirect
@@ -77,8 +77,6 @@ replace webtyp.com/dom => ../../../webtyp/dom
 replace webtyp.com/gamepad => ../../../webtyp/gamepad
 
 replace webtyp.com/dbsync => ../../../webtyp/dbsync
-
-replace webtyp.com/storage => ../../../webtyp/storage
 
 replace webtyp.com/view => ../../../webtyp/view
 

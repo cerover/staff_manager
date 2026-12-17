@@ -28,12 +28,12 @@ require (
 	webtyp.com/color v0.1.18 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
-	webtyp.com/crud v0.0.49 // indirect
+	webtyp.com/crud v0.0.50 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/css v0.4.42 // indirect
 	webtyp.com/dbsync v0.0.0-00010101000000-000000000000 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
-	webtyp.com/ddl v0.0.65 // indirect
+	webtyp.com/ddl v0.0.66 // indirect
 	webtyp.com/definitioncheck v0.0.17 // indirect
 	webtyp.com/deploy v0.2.120 // indirect
 	webtyp.com/devbrowser v0.6.47 // indirect
@@ -64,8 +64,8 @@ require (
 	webtyp.com/model v0.2.35 // indirect
 	webtyp.com/modfind v0.0.11 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/orm v0.12.72 // indirect
-	webtyp.com/outbox v0.1.73 // indirect
+	webtyp.com/orm v0.12.73 // indirect
+	webtyp.com/outbox v0.1.74 // indirect
 	webtyp.com/postgres v0.4.56 // indirect
 	webtyp.com/pwa v0.2.24 // indirect
 	webtyp.com/router v0.5.25 // indirect
@@ -73,7 +73,7 @@ require (
 	webtyp.com/screenshot v0.0.2 // indirect
 	webtyp.com/securityevent v0.0.10 // indirect
 	webtyp.com/sitec v0.2.135 // indirect
-	webtyp.com/storage v0.2.9 // indirect
+	webtyp.com/storage v0.2.14 // indirect
 	webtyp.com/svg v0.3.46 // indirect
 	webtyp.com/time v0.6.8 // indirect
 	webtyp.com/tinygo v1.0.2 // indirect
@@ -86,8 +86,6 @@ require (
 replace github.com/veltylabs/staff_manager => ..
 
 replace webtyp.com/dbsync => ../../../../webtyp/dbsync
-
-replace webtyp.com/storage => ../../../../webtyp/storage
 
 replace webtyp.com/view => ../../../../webtyp/view
 
