@@ -1,8 +1,8 @@
 package seed
 
 import (
-	staffmanager "github.com/veltylabs/staff_manager"
-	"github.com/veltylabs/staff_manager/ui"
+	staffmanager "github.com/cerover/staff_manager"
+	"github.com/cerover/staff_manager/ui"
 	"webtyp.com/crud"
 	"webtyp.com/input"
 	"webtyp.com/orm"

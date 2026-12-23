@@ -51,7 +51,7 @@ exception in one module's copy.
 
 Master plan (cross-repo status, whitelist rationale, dispatch order):
 [`app-releases/docs/REUSABLE_MODULES_MASTER_PLAN.md`](https://github.com/webtyp/app/blob/main/docs/REUSABLE_MODULES_MASTER_PLAN.md).
-Reference implementation (the pattern every module replicates): `github.com/veltylabs/service_catalog`.
+Reference implementation (the pattern every module replicates): `github.com/cerover/service_catalog`.
 
 ### Domain-specific notes (edit per module — nothing above this line)
 

@@ -1,7 +1,7 @@
 package seed
 
 import (
-	staffmanager "github.com/veltylabs/staff_manager"
+	staffmanager "github.com/cerover/staff_manager"
 )
 
 type Data struct {

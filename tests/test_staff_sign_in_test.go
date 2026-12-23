@@ -3,7 +3,7 @@ package tests
 import (
 	"testing"
 
-	"github.com/veltylabs/staff_manager"
+	"github.com/cerover/staff_manager"
 	"webtyp.com/crud"
 	"webtyp.com/model"
 	"webtyp.com/orm"

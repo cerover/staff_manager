@@ -1,7 +1,7 @@
 package buildassets
 
 import (
-	"github.com/veltylabs/staff_manager/ui"
+	"github.com/cerover/staff_manager/ui"
 	"webtyp.com/svg"
 	"webtyp.com/svg/sprite"
 )

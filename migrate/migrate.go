@@ -3,7 +3,7 @@ package migrate
 import (
 	"webtyp.com/ddl"
 
-	staffmanager "github.com/veltylabs/staff_manager"
+	staffmanager "github.com/cerover/staff_manager"
 )
 
 func Migrate(conn ddl.Execer, ddlCompiler ddl.Compiler) error {

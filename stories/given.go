@@ -3,18 +3,15 @@
 package stories
 
 import (
-	staffmanager "github.com/veltylabs/staff_manager"
-	"github.com/veltylabs/staff_manager/ui"
+	staffmanager "github.com/cerover/staff_manager"
+	"github.com/cerover/staff_manager/ui"
 	"webtyp.com/apptest"
-	"webtyp.com/components/targetlist"
+	"webtyp.com/components/drive/targetlist"
 	"webtyp.com/widget"
 )
 
 // crudToggle es el botón «+» de la lista (layout/crudview): abre una ficha nueva.
 const crudToggle = "cv-crudtoggle"
-
-// clsRow es una fila de la lista de «Personal» (layout/crudview dibuja la lista con targetlist).
-var clsRow = targetlist.NameTargetList.Class(targetlist.PartRow)
 
 // Given es lo que las historias de staff_manager necesitan de otros dominios, armado por la app.
 type Given struct {
@@ -59,6 +56,8 @@ func addProfessional(admin *apptest.Session, rut, name, specialty string, active
 	admin.FillField(staffmanager.StaffMember_.Rut, rut)
 	if active {
 		admin.Check(staffmanager.StaffMember_.IsActive)
+	} else {
+		admin.Uncheck(staffmanager.StaffMember_.IsActive)
 	}
 	if specialty != "" {
 		admin.FillField(staffmanager.StaffMember_.Specialty, specialty)
@@ -77,7 +76,7 @@ func AddInactiveProfessional(admin *apptest.Session, rut, name, specialty string
 // ActivateProfessional marca «Activo» al profesional llamado name en «Personal», desde la sesión del administrador.
 func ActivateProfessional(admin *apptest.Session, name string) {
 	admin.OpenScreen(ui.ID)
-	admin.Find(clsRow).WithText(name).Click()
+	targetlist.Drive(admin).Open(name)
 	admin.FindField(staffmanager.StaffMember_.Name).ExpectValue(name) // la ficha de esa persona quedó abierta
 	admin.Check(staffmanager.StaffMember_.IsActive)
 }
@@ -86,7 +85,7 @@ func ActivateProfessional(admin *apptest.Session, name string) {
 // administrador, como cuando alguien deja de trabajar en la clínica.
 func DeactivateProfessional(admin *apptest.Session, name string) {
 	admin.OpenScreen(ui.ID)
-	admin.Find(clsRow).WithText(name).Click()
+	targetlist.Drive(admin).Open(name)
 	admin.FindField(staffmanager.StaffMember_.Name).ExpectValue(name) // la ficha de esa persona quedó abierta
 	admin.Uncheck(staffmanager.StaffMember_.IsActive)
 }

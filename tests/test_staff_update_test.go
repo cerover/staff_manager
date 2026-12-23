@@ -1,7 +1,7 @@
 package tests
 
 import (
-	"github.com/veltylabs/staff_manager"
+	"github.com/cerover/staff_manager"
 	"testing"
 	"webtyp.com/crud"
 	"webtyp.com/model"

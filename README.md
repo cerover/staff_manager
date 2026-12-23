@@ -28,7 +28,7 @@ saber quién es el profesional de una cuenta, o cuando el inicio de sesión por 
 package main
 
 import (
-	staffmanager "github.com/veltylabs/staff_manager"
+	staffmanager "github.com/cerover/staff_manager"
 	"webtyp.com/fmt"
 	"webtyp.com/input"
 	"webtyp.com/orm"

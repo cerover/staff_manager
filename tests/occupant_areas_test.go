@@ -3,7 +3,7 @@ package tests
 import (
 	"testing"
 
-	staffmanager "github.com/veltylabs/staff_manager"
+	staffmanager "github.com/cerover/staff_manager"
 )
 
 // El mapa de ocupación filtra a los profesionales por área: OccupantAreas entrega la especialidad de cada uno activo;

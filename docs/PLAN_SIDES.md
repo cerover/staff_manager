@@ -36,7 +36,7 @@ Regla: skill `project-layout` («Sides: by folder and imports, never by tags»).
    package buildassets
 
    import (
-   	"github.com/veltylabs/staff_manager/ui"
+   	"github.com/cerover/staff_manager/ui"
    	"webtyp.com/svg"
    	"webtyp.com/svg/sprite"
    )
@@ -52,7 +52,7 @@ Regla: skill `project-layout` («Sides: by folder and imports, never by tags»).
    ```
 2. Crear `ui/buildassets/css.go` (`package buildassets`) con `func RenderCSS() *css.Stylesheet` usando `widgetstyle.For(&ui.ProfessionalForm{})` y `ui.PartField`, `ui.PartInput`, `ui.PartMessage`, `ui.PartSubmit`.
 3. Borrar `ui/svg.go` y `ui/css.go`.
-4. En `tests/ui_css_test.go`: quitar `//go:build !wasm`, importar `"github.com/veltylabs/staff_manager/ui/buildassets"` en lugar de `ui`, y verificar `buildassets.RenderCSS() == nil`.
+4. En `tests/ui_css_test.go`: quitar `//go:build !wasm`, importar `"github.com/cerover/staff_manager/ui/buildassets"` en lugar de `ui`, y verificar `buildassets.RenderCSS() == nil`.
 
 ## Verificación
 
