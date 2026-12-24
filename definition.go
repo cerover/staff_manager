@@ -6,8 +6,10 @@ import (
 )
 
 var StaffMemberModel = model.Definition{
-	Name:  "staff_member",
-	Allow: model.Create | model.Read | model.Update | model.Delete,
+	Name: "staff_member",
+	// En el sitio público sale el nombre y la especialidad de quien está activo; un cambio aquí lo vuelve a publicar.
+	PublicKind: model.PublicPerson,
+	Allow:      model.Create | model.Read | model.Update | model.Delete,
 	Rules: model.Rules{
 		Create: model.AddMyBusinessRule,
 		Update: model.AddMyBusinessRule,
@@ -19,8 +21,8 @@ var StaffMemberModel = model.Definition{
 		{Name: "tenant_id", Type: model.Text(), NotNull: true, ServerOnly: true},
 		{Name: "user_id", Type: model.Text(), NotNull: true, ServerOnly: true},
 		{Name: "rut", Type: input.Rut(), Label: "Rut", NotNull: true, Permitted: model.Permitted{Minimum: 1, Maximum: 12}, Item: model.ItemDescription},
-		{Name: "name", Type: input.Text(), Label: "Name", NotNull: true, Permitted: model.Permitted{Minimum: 1, Maximum: 255}, Item: model.ItemLabel},
-		{Name: "specialty", Type: input.Text(), Label: "Specialty", Permitted: model.Permitted{Maximum: 120}},
+		{Name: "name", Type: input.Text(), Label: "Name", NotNull: true, Permitted: model.Permitted{Minimum: 1, Maximum: 255}, Item: model.ItemLabel, PublicRole: model.PublicTitle},
+		{Name: "specialty", Type: input.Text(), Label: "Specialty", Permitted: model.Permitted{Maximum: 120}, PublicRole: model.PublicSummary},
 		{Name: "role", Type: input.Text(), Label: "Role", Permitted: model.Permitted{Maximum: 60}},
 		{Name: "is_active", Type: input.Checkbox(), Label: "Active"},
 		{Name: "updated_at", Type: model.NanoTime(), OmitEmpty: true, ServerOnly: true},
