@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/cerover/staff_manager v0.1.273
-	webtyp.com/apptest v0.0.33
+	webtyp.com/apptest v0.0.34
 	webtyp.com/components/drive v0.8.109
 	webtyp.com/widget v0.6.61
 )
@@ -41,7 +41,7 @@ require (
 	webtyp.com/device v0.1.7 // indirect
 	webtyp.com/document v0.0.7 // indirect
 	webtyp.com/dom v0.13.48 // indirect
-	webtyp.com/env v0.1.12 // indirect
+	webtyp.com/env v0.1.13 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.24 // indirect
 	webtyp.com/fetch v0.1.36 // indirect
