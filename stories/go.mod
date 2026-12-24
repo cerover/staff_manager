@@ -3,7 +3,7 @@ module github.com/cerover/staff_manager/stories
 go 1.27.4
 
 require (
-	github.com/cerover/staff_manager v0.1.275
+	github.com/cerover/staff_manager v0.1.276
 	webtyp.com/apptest v0.0.34
 	webtyp.com/components/drive v0.8.109
 	webtyp.com/widget v0.6.61
