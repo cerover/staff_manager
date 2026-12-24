@@ -3,7 +3,7 @@ module github.com/cerover/staff_manager/stories
 go 1.27.4
 
 require (
-	github.com/cerover/staff_manager v0.1.280
+	github.com/cerover/staff_manager v0.1.281
 	webtyp.com/apptest v0.0.38
 	webtyp.com/components/drive v0.8.109
 	webtyp.com/widget v0.6.61
@@ -35,7 +35,7 @@ require (
 	webtyp.com/dbsync v0.3.135 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/ddl v0.0.69 // indirect
-	webtyp.com/definitioncheck v0.0.20 // indirect
+	webtyp.com/definitioncheck v0.0.21 // indirect
 	webtyp.com/deploy v0.2.127 // indirect
 	webtyp.com/devbrowser v0.6.58 // indirect
 	webtyp.com/device v0.1.7 // indirect
