@@ -24,7 +24,7 @@ var StaffMemberModel = model.Definition{
 		{Name: "name", Type: input.Text(), Label: "Name", NotNull: true, Permitted: model.Permitted{Minimum: 1, Maximum: 255}, Item: model.ItemLabel, PublicRole: model.PublicTitle},
 		{Name: "specialty", Type: input.Text(), Label: "Specialty", Permitted: model.Permitted{Maximum: 120}, PublicRole: model.PublicSummary},
 		{Name: "role", Type: input.Text(), Label: "Role", Permitted: model.Permitted{Maximum: 60}},
-		{Name: "is_active", Type: input.Checkbox(), Label: "Active"},
+		{Name: "is_active", Type: input.Checkbox(), Label: "Active", PublicRole: model.PublicShownWhenTrue},
 		{Name: "updated_at", Type: model.NanoTime(), OmitEmpty: true, ServerOnly: true},
 	},
 }
