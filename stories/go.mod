@@ -3,7 +3,7 @@ module github.com/cerover/staff_manager/stories
 go 1.27.4
 
 require (
-	github.com/cerover/staff_manager v0.1.289
+	github.com/cerover/staff_manager v0.1.290
 	webtyp.com/apptest v0.0.46
 	webtyp.com/components/drive v0.8.109
 	webtyp.com/widget v0.6.62
@@ -52,7 +52,7 @@ require (
 	webtyp.com/font v0.0.8 // indirect
 	webtyp.com/goesm v0.1.3 // indirect
 	webtyp.com/html v0.0.45 // indirect
-	webtyp.com/icons v0.0.71 // indirect
+	webtyp.com/icons v0.0.72 // indirect
 	webtyp.com/idempotency v0.1.48 // indirect
 	webtyp.com/image v0.1.43 // indirect
 	webtyp.com/input v0.2.25 // indirect
@@ -76,7 +76,7 @@ require (
 	webtyp.com/securityevent v0.0.17 // indirect
 	webtyp.com/sitec v0.2.173 // indirect
 	webtyp.com/storage v0.3.0 // indirect
-	webtyp.com/svg v0.3.56 // indirect
+	webtyp.com/svg v0.3.57 // indirect
 	webtyp.com/time v0.7.1 // indirect
 	webtyp.com/tinygo v1.0.2 // indirect
 	webtyp.com/unixid v0.3.10 // indirect
