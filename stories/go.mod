@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/cerover/staff_manager v0.1.286
-	webtyp.com/apptest v0.0.45
+	webtyp.com/apptest v0.0.46
 	webtyp.com/components/drive v0.8.109
 	webtyp.com/widget v0.6.62
 )
@@ -18,7 +18,7 @@ require (
 	golang.org/x/mod v0.41.0 // indirect
 	golang.org/x/sync v0.23.0 // indirect
 	golang.org/x/tools v0.51.0 // indirect
-	webtyp.com/artifacts v0.1.20 // indirect
+	webtyp.com/artifacts v0.1.25 // indirect
 	webtyp.com/await v0.1.4 // indirect
 	webtyp.com/backoff v0.2.7 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
@@ -38,7 +38,7 @@ require (
 	webtyp.com/definitioncheck v0.0.22 // indirect
 	webtyp.com/deploy v0.2.128 // indirect
 	webtyp.com/devbrowser v0.6.61 // indirect
-	webtyp.com/device v0.1.7 // indirect
+	webtyp.com/device v0.1.8 // indirect
 	webtyp.com/document v0.0.7 // indirect
 	webtyp.com/dom v0.13.49 // indirect
 	webtyp.com/env v0.1.13 // indirect
@@ -74,7 +74,7 @@ require (
 	webtyp.com/rpc v0.2.74 // indirect
 	webtyp.com/screenshot v0.0.2 // indirect
 	webtyp.com/securityevent v0.0.16 // indirect
-	webtyp.com/sitec v0.2.172 // indirect
+	webtyp.com/sitec v0.2.173 // indirect
 	webtyp.com/storage v0.2.18 // indirect
 	webtyp.com/svg v0.3.56 // indirect
 	webtyp.com/time v0.6.10 // indirect
